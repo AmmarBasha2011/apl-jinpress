@@ -1,0 +1,20 @@
+{
+  "name": "jinpress",
+  "package": "jinpress",
+  "version": "1.0.0",
+  "title": "مكتبة jinpress — مكتبة jinpress للغة APL للغة APL",
+  "description": "مكتبة jinpress للغة APL. كلمات عربية للغة APL تلف حزمة jinpress.",
+  "entry": "jinpress_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jinpress"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jinpress"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jinpress"
+}
